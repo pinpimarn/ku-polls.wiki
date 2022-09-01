@@ -1,4 +1,4 @@
 Project documentation for the KU Polls wen application project.
 
-[[Vision Statement]] <br/>
-[[Requirements]]
+* [[Vision Statement]] <br/>
+* [[Requirements]]
