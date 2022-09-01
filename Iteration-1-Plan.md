@@ -1,7 +1,7 @@
 
 ## Goal
 
-to be added
+A functional web application that enables users to create polls and participate in existing polls. The application can accurately count the number of votes cast for each question and present the results for a chosen poll or survey.
 
 ## Features
 
