@@ -15,7 +15,7 @@ Improve the navigation and page layout, add an end date for a poll, and add some
 
 ## Evaluation Criteria
 
-1. Application should allow a user to vote on a poll, count the result correctly, and shows the total vote and the result. It shoild also displays all sorted poll questions.
+1. Application should allow a user to vote on a poll, count the result correctly, and shows the total vote and the result. It should also displays all sorted poll questions.
 2. All page navigation link corectly.
 3. Page layout is better than the former version.
 4. No secret code reveal in repository.
@@ -23,7 +23,7 @@ Improve the navigation and page layout, add an end date for a poll, and add some
 
 
 ## Retrospective Summary
-
+I've learned how to make navigation between pages and working on model. 
 > Review your work and what you learned about applying a process and/or technology.
 >
 > Summarize what you learned here. This is a reminder to yourself and an aid to other students.
